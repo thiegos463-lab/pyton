@@ -1,0 +1,5 @@
+nome=input('Nome do usuario: ')
+dia=input('Dia do nascimente: ')
+mes=input('Mes do nascimento: ')
+ano=input('Ano do nascimento: ')
+print('Olá bem vindo: ',nome,'sua data de nascimento é: ',dia,'/',mes,'/',ano,'.')
